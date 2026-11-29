@@ -1,1 +1,0 @@
-# LogoBuilder-MTK-For-Android
